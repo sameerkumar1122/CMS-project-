@@ -1,5 +1,4 @@
 # CMS-project-
-The Customer Management System (CMS) is a Python-based desktop application built using the Tkinter library for graphical user interface (GUI) development. The system helps users manage customer information efficiently by providing options to add, search, modify, delete, display, save, and load customer records. It serves as a simple yet practical example of data handling, validation, and file storage in Python
 
 
 
